@@ -1,140 +1,89 @@
-# ✨ Afrin Chowdhury — Personal Portfolio
+# Afrin Chowdhury | Personal Portfolio
 
-A modern, responsive, and professionally designed personal portfolio website that showcases my academic journey, achievements, skills, projects, and professional identity.
+**Turning Ideas into Strategic Impact.**
 
-🌐 **Live Website:** [Visit My Portfolio](https://afrin-portfolio.ai.studio/)
+Welcome to my personal portfolio repository. This project showcases my academic background, professional interests, achievements, skills, and experiences as a Finance undergraduate at Jagannath University, Bangladesh.
 
-## 👩‍💻 About Me
+The portfolio serves as my digital professional identity, bringing together my work, accomplishments, and aspirations in one place.
 
-Hi, I'm **Afrin Chowdhury**, a Business Administration undergraduate majoring in Finance at Jagannath University, Bangladesh.
-
-I'm passionate about business strategy, financial analysis, strategic problem-solving, content writing, and effective communication.
-
-This portfolio serves as my digital identity, bringing together my academic background, achievements, professional skills, and projects in one place.
-
-**Personal tagline:**  
-*Turning Ideas into Strategic Impact.*
-
-## 🎯 Project Objectives
-
-- Establish a professional online presence.
-- Showcase academic qualifications and achievements.
-- Highlight business and analytical capabilities.
-- Present projects and case competition experiences.
-- Connect with recruiters, professionals, and potential collaborators.
-- Provide easy access to my professional CV and contact information.
-
-## 🚀 Website Features
-
-- **Personal Introduction:** A professional homepage with my profile and introduction.
-- **About Me:** My background, interests, and professional goals.
-- **Education:** Academic qualifications and achievements.
-- **Skills & Expertise:** Business, analytical, communication, and technical skills.
-- **Achievements:** Case competition recognition and accomplishments.
-- **Certifications:** Professional training and certifications.
-- **Projects & Case Studies:** A showcase of academic and business-related work.
-- **Contact:** Direct professional communication links.
-- **Responsive UI:** Optimized for desktop, tablet, and mobile devices.
-
-## 🎨 UI & Design System
-
-The website follows a premium, minimalist corporate aesthetic.
-
-| Element | Design |
-|---|---|
-| Primary Color | Midnight Navy `#14243A` |
-| Background | Warm Ivory `#F7F5EF` |
-| Accent | Champagne Gold `#C6A66B` |
-| Secondary | Slate Blue `#263B50` |
-| Heading Font | Playfair Display |
-| Body Font | Inter |
-
-The design focuses on clean layouts, elegant typography, balanced spacing, and a consistent visual identity.
-
-## 🛠️ Technology Stack
-
-The project is designed around the following technologies:
-
-- React.js
-- TypeScript
-- Tailwind CSS
-- Lucide Icons
-- Lovable AI
-
-Backend services such as Supabase or Lovable Cloud can be integrated for authentication, content management, and file storage.
-
-## 📂 Website Sections
-
-1. Home
-2. About Me
-3. Achievements & Recognition
-4. Skills & Expertise
-5. Education
-6. Leadership & Activities
-7. Certifications & Training
-8. Projects & Case Studies
-9. Languages & Interests
-10. Contact
-
-## 🏆 Achievements
-
-- Winner — Creative Maniac Content Writing Case Competition.
-- Finalist — Checkmate 3.0: A Battle of Strategic Minds.
-
-## 📬 Connect With Me
-
-- **Email:** afrinchowdhury2626@gmail.com
-- **LinkedIn:** [Afrin Chowdhury](https://www.linkedin.com/in/afrin-chowdhury-74751944a/)
-- **Portfolio:** [afrin-portfolio.ai.studio](https://afrin-portfolio.ai.studio/)
-
-## 💻 Getting Started
-
-To run the project locally, clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-Navigate to the project directory:
-
-```bash
-cd afrin-portfolio
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Build the project for production:
-
-```bash
-npm run build
-```
-
-*Note: These commands assume a Vite-based React project. Adjust them if your generated project uses a different setup.*
-
-## 🌱 Future Improvements
-
-- Enhanced project and case study showcase.
-- Dynamic content management dashboard.
-- Improved SEO and social media integration.
-- Additional interactive UI elements.
-- Continuous design and performance improvements.
-
-## 📄 License
-
-This project is my personal portfolio and branding website. All personal content, photographs, and original materials belong to their respective owners.
+🌐 **Live Portfolio:** [Visit My Portfolio](https://afrin-portfolio.ai.studio/)
 
 ---
 
-**Designed with purpose. Built on curiosity. Driven by growth.**
+## About Me
 
-© Afrin Chowdhury. All Rights Reserved.
+I am a BBA undergraduate majoring in Finance at Jagannath University, with a strong interest in business strategy, financial analysis, leadership, and creative problem-solving.
+
+I enjoy exploring business challenges, developing strategic ideas, participating in competitions, and continuously improving my professional and communication skills.
+
+My goal is to combine financial knowledge, analytical thinking, and creativity to create meaningful impact.
+
+## Portfolio Highlights
+
+- **About Me** – My background, interests, and professional introduction.
+- **Education** – Academic journey and qualifications.
+- **Achievements** – Competition results and recognitions.
+- **Skills** – Technical, analytical, communication, and leadership skills.
+- **Certifications** – Professional development and learning credentials.
+- **Leadership & Activities** – Extracurricular involvement and experiences.
+- **Projects & Case Studies** – Selected academic and business-related work.
+- **Contact** – Professional contact information and social links.
+
+## Achievements
+
+- Winner – Creative Maniac Content Writing Case Competition.
+- Finalist – Checkmate 3.0: A Battle of Strategic Minds.
+
+## Skills
+
+**Business & Analytical Skills**
+- Business Case Analysis
+- Financial Analysis
+- Strategic Planning
+- Problem Solving
+
+**Communication & Leadership**
+- Content Writing
+- Public Speaking
+- Presentation Delivery
+- Leadership & Teamwork
+- Academic Mentoring
+
+**Technical Skills**
+- Microsoft Excel
+- Microsoft Word
+- Microsoft PowerPoint
+- Social Media Management
+
+## Education
+
+**Bachelor of Business Administration (BBA), Finance**  
+Jagannath University, Bangladesh  
+2025 – Present | Expected Graduation: 2029
+
+## Certifications
+
+- Harvard ManageMentor – Presentation Skills
+- Spoken English Certification – 10 Minute School
+
+## Languages
+
+- Bengali – Native
+- English – Professional Working Proficiency
+
+## Connect With Me
+
+- **Email:** afrinchowdhury2626@gmail.com
+- **LinkedIn:** [Afrin Chowdhury](https://www.linkedin.com/in/afrin-chowdhury-74751944a)
+- **Portfolio:** [Visit Website](https://afrin-portfolio.ai.studio/)
+
+---
+
+## Project Purpose
+
+This portfolio is designed to establish a professional online presence, present my qualifications and accomplishments, and make it easier for recruiters, collaborators, and professionals to learn more about my background.
+
+Thank you for visiting my repository!
+
+**© Afrin Chowdhury. All rights reserved.**
+
